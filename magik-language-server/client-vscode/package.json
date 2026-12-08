@@ -475,7 +475,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/mocha": "^10.0.10",
-    "@types/node": "^26.6.5",
+    "@types/node": "^26.6.11",
     "@typescript-eslint/parser": "^8.74.0",
     "@vscode/vsce": "^4.1.1",
     "eslint": "^10.15.0",
